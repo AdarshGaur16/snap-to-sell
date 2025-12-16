@@ -28,7 +28,7 @@ st.markdown("""
 
     /* Main Container Padding */
     .block-container {
-        padding-top: 2rem;
+        padding-top: 4rem;
         padding-bottom: 2rem;
     }
 
